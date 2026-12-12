@@ -1,0 +1,32 @@
+﻿import type { Lesson, Question } from "../../../types.ts";
+import { ansQ } from "../unit-9/problib.ts";
+const q = (id: string, stem: string, lines: [string, string, "M" | "A" | "R"][], finalAnswer: string, difficulty: "foundation" | "core" | "challenge" = "core"): Question => ansQ({ id: `bank-u13-joint-${id}`, difficulty, stem, lines: lines.map(([reasoning, working, markCode]) => ({ reasoning, working, markCode })), finalAnswer, principles: [{ kind: "law", name: "Joint distribution", statement: "Marginals sum or integrate joint probabilities; independence requires factorisation into marginals." }], commonErrors: ["Confusing a joint probability with a marginal probability.", "Assuming independence without checking factorisation."] });
+const questions: Question[] = [
+  q("q1", "A joint distribution for binary $X,Y$ has probabilities $0.1,0.2,0.3,0.4$ at $(0,0),(0,1),(1,0),(1,1)$. Verify validity and find both marginals.", [["Check non-negativity and that all joint probabilities sum to 1.", "$0.1+0.2+0.3+0.4=1$", "M"], ["Sum across rows for $X$.", "$P(X=0)=0.3$, $P(X=1)=0.7$", "M"], ["Sum down columns for $Y$.", "$P(Y=0)=0.4$, $P(Y=1)=0.6$", "A"]], "Valid; $P_X=(0.3,0.7)$, $P_Y=(0.4,0.6)$", "foundation"),
+  q("q2", "Using the joint distribution in Question 1, find $P(X+Y=1)$ and $P(X=1\\mid Y=1)$.", [["The sum is 1 in disjoint cells $(0,1)$ and $(1,0)$.", "$P(X+Y=1)=0.2+0.3=0.5$", "M"], ["Apply conditional probability using $P(Y=1)=0.6$.", "$P(X=1\\mid Y=1)=0.4/0.6=2/3$", "A"]], "$0.5$ and $2/3$"),
+  q("q3", "For binary variables $X,Y$, probabilities at $(0,0),(0,1),(1,0),(1,1)$ are $0.3,0.3,0.2,0.2$. Determine whether they are independent.", [["Find the marginals.", "$P(X=1)=0.4$, $P(Y=1)=0.5$", "M"], ["Check the joint probability factors into its marginals.", "$P(0,0)=0.3=(0.6)(0.5)$, $P(0,1)=0.3=(0.6)(0.5)$, $P(1,0)=0.2=(0.4)(0.5)$, $P(1,1)=0.2=(0.4)(0.5)$.", "M"], ["Conclude independence.", "$X$ and $Y$ are independent.", "A"]], "Independent", "core"),
+  q("q4", "For the joint distribution in Question 3, calculate $E(X)$, $E(Y)$ and $E(XY)$.", [["For binary indicators, each mean is its probability of value 1.", "$E(X)=0.4$, $E(Y)=0.5$", "M"], ["$XY$ equals 1 only in cell $(1,1)$.", "$E(XY)=P(X=1,Y=1)=0.2$", "A"]], "$E(X)=0.4$, $E(Y)=0.5$, $E(XY)=0.2$", "foundation"),
+  q("q5", "Using the distribution in Question 3, find $\\operatorname{Var}(X)$, $\\operatorname{Var}(Y)$ and $\\operatorname{Cov}(X,Y)$.", [["For Bernoulli variables, variance is $p(1-p)$.", "$\\operatorname{Var}(X)=0.4(0.6)=0.24$, $\\operatorname{Var}(Y)=0.5(0.5)=0.25$", "M"], ["Use covariance as $E(XY)-E(X)E(Y)$.", "$0.2-(0.4)(0.5)=0$", "A"]], "$0.24$, $0.25$ and $0$"),
+  q("q6", "For independent $X,Y$ from Question 3, calculate $E(2X+3Y)$ and $\\operatorname{Var}(2X+3Y)$.", [["Expectation is linear.", "$E(2X+3Y)=2(0.4)+3(0.5)=2.3$", "M"], ["For independent variables, add scaled variances.", "$\\operatorname{Var}(2X+3Y)=4(0.24)+9(0.25)=3.21$", "M"], ["State both results.", "$E=2.3$, variance $=3.21$", "A"]], "$E=2.3$, $\\operatorname{Var}=3.21$", "challenge"),
+  q("q7", "A joint distribution on $X,Y\\in\\{0,1,2\\}$ has rows (in increasing $Y$): for $X=0$, $(0.1,0.1,0.1)$; for $X=1$, $(0.1,0.2,0.1)$; for $X=2$, $(0.1,0.1,0.1)$. Find $E(X)$, $E(Y)$, both variances, $E(XY)$ and covariance.", [["Sum rows and calculate the weighted mean for $X$.", "$P_X=(0.3,0.4,0.3)$; $E(X)=0(0.3)+1(0.4)+2(0.3)=1$", "M"], ["Sum columns and calculate the weighted mean for $Y$.", "$P_Y=(0.3,0.4,0.3)$; $E(Y)=1$", "M"], ["Use the marginal distribution to calculate second moments and variances.", "$E(X^2)=1.6$, $\\operatorname{Var}(X)=1.6-1^2=0.6$; symmetry gives $\\operatorname{Var}(Y)=0.6$", "M"], ["Weight joint cells by $xy$; covariance is $E(XY)-E(X)E(Y)$.", "$E(XY)=0.2+0.2+0.2+0.4=1$; $\\operatorname{Cov}(X,Y)=1-1(1)=0$", "A"]], "$E(X)=E(Y)=1$, variances $0.6$ each, $E(XY)=1$, covariance $0$", "challenge"),
+  q("q8", "A joint density is $f(x,y)=1$ for $0<x<1,0<y<1$ and zero otherwise. Find its marginals, determine independence, and calculate $E(XY)$.", [["Integrate over the other variable to find each marginal.", "$f_X(x)=\\int_0^1 1\\,dy=1$, $f_Y(y)=\\int_0^1 1\\,dx=1$", "M"], ["The joint density factors as the product of the marginals.", "$f(x,y)=f_X(x)f_Y(y)$; independent", "M"], ["Use independence and the uniform marginal means.", "$E(XY)=E(X)E(Y)=(1/2)(1/2)=1/4$", "A"]], "Uniform marginals on $(0,1)$; independent; $E(XY)=1/4$", "core"),
+];
+export const lesson133: Lesson = {
+  id: "bank-u13-joint", code: "13-3", title: "Joint Distributions and Moments",
+  goal: "I can read joint distributions, derive marginals and conditional probabilities, test independence, and calculate moments and covariance.", standards: [],
+  vocabulary: [
+    { term: "joint distribution", definition: "Probabilities or a density assigned to pairs of values of two random variables." },
+    { term: "marginal distribution", definition: "The distribution of one variable obtained by summing or integrating over the other." },
+    { term: "independence", definition: "A condition in which joint probabilities factor into products of marginal probabilities." },
+    { term: "covariance", definition: "$\\operatorname{Cov}(X,Y)=E(XY)-E(X)E(Y)$, measuring joint variation." },
+  ],
+  concepts: [{ id: "bank-u13-joint-concept", title: "Joint probability and moments", skill: "Move from joint probabilities to marginals, independence and moments of variables or their linear combinations.",
+    lesson: { sections: [
+      { heading: "Joint tables and marginals", body: "A valid discrete joint table has non-negative entries summing to 1. Sum rows or columns for marginal probabilities. Conditional probability uses $P(A\\mid B)=P(A\\cap B)/P(B)$." },
+      { heading: "Independence and expectation", body: "For independence, check $P(X=x,Y=y)=P(X=x)P(Y=y)$ (or $f(x,y)=f_X(x)f_Y(y)$ for densities). Compute $E(XY)$ by weighting each pair by its joint probability." },
+      { heading: "Variance and covariance", body: "Use $\\operatorname{Var}(X)=E(X^2)-[E(X)]^2$ and $\\operatorname{Cov}(X,Y)=E(XY)-E(X)E(Y)$. For independent variables, covariance is zero and scaled variances add." },
+    ], keyFormulas: [
+      { name: "Covariance", statement: "$\\operatorname{Cov}(X,Y)=E(XY)-E(X)E(Y)$" },
+      { name: "Linear combination", statement: "$\\operatorname{Var}(aX+bY)=a^2\\operatorname{Var}(X)+b^2\\operatorname{Var}(Y)+2ab\\operatorname{Cov}(X,Y)$" },
+    ] }, questions }],
+};

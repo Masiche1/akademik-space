@@ -1,0 +1,957 @@
+import type { Lesson, Question } from "../../../types.ts";
+import { ansQ } from "../unit-9/problib.ts";
+
+/* ================= Unit 11 / T24: Chi-squared tests of independence ================= */
+
+const t24a: Question[] = [
+  ansQ({
+    id: "bank-u11-ind-s1-q1",
+    difficulty: "easy",
+    stem: "Gender vs preferred mathematics learning method (n = 150):\n\n| Gender | Textbooks | Videos | Quizzes | Total |\n|---|---:|---:|---:|---:|\n| Male | 30 | 25 | 15 | 70 |\n| Female | 20 | 35 | 25 | 80 |\n| Total | 50 | 60 | 40 | 150 |\n\n(a) $H_0$. (b) $H_1$. (c) Expected frequency for males preferring textbooks.",
+    parts: [
+      { label: "a", prompt: "$H_0$", marks: 1 },
+      { label: "b", prompt: "$H_1$", marks: 1 },
+      { label: "c", prompt: "Expected", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$H_0$: gender and learning-method preference are independent.", working: "independent", markCode: "M", part: "a" },
+      { reasoning: "$H_1$: they are associated (not independent).", working: "associated", markCode: "M", part: "b" },
+      { reasoning: "$E=\\frac{70\\times50}{150}=\\frac{3500}{150}\\approx23.33$.", working: "23.33", markCode: "M", part: "c" },
+    ],
+    finalAnswer: "$H_0$: independent; $H_1$: associated; $E\\approx23.33$",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s1-q2",
+    difficulty: "easy",
+    stem: "Employment status vs qualification (n = 200):\n\n| Status | Secondary | Diploma | Degree | Total |\n|---|---:|---:|---:|---:|\n| Employed | 40 | 35 | 45 | 120 |\n| Unemployed | 30 | 25 | 25 | 80 |\n| Total | 70 | 60 | 70 | 200 |\n\nCalculate all six expected frequencies.",
+    lines: [
+      { reasoning: "$E_{ij}=\\frac{\\text{row}\\times\\text{col}}{N}$: employed row gives $\\frac{120\\times70}{200}=42$, $36$, $42$; unemployed gives $28$, $24$, $28$.", working: "42,36,42 / 28,24,28", markCode: "M" },
+      { reasoning: "State answer.", working: "as above", markCode: "A" },
+    ],
+    finalAnswer: "Employed: 42, 36, 42; Unemployed: 28, 24, 28",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s1-q3",
+    difficulty: "medium",
+    stem: "Gender vs sports-club participation (n = 160):\n\n| Gender | Participates | Does not | Total |\n|---|---:|---:|---:|\n| Male | 45 | 35 | 80 |\n| Female | 30 | 50 | 80 |\n| Total | 75 | 85 | 160 |\n\n(a) Expected frequencies. (b) Chi-squared statistic.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Each row identical margins: $E=37.5, 42.5$ for both rows.", working: "37.5, 42.5", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=2\\left(\\frac{56.25}{37.5}+\\frac{56.25}{42.5}\\right)=2(1.5+1.324)=5.65$.", working: "$5.65$", markCode: "M", part: "b" },
+    ],
+    finalAnswer: "Expected 37.5, 42.5 each row; $\\chi^2\\approx5.65$",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s1-q4",
+    difficulty: "medium",
+    stem: "Year of study vs accommodation (n = 300):\n\n| Year | Campus | Off-campus | Total |\n|---|---:|---:|---:|\n| First | 70 | 30 | 100 |\n| Second | 50 | 50 | 100 |\n| Third | 30 | 70 | 100 |\n| Total | 150 | 150 | 300 |\n\n(a) Degrees of freedom. (b) Expected frequency for third-years on campus.",
+    parts: [
+      { label: "a", prompt: "df", marks: 1 },
+      { label: "b", prompt: "Expected", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$df=(3-1)(2-1)=2$.", working: "df 2", markCode: "M", part: "a" },
+      { reasoning: "$E=\\frac{100\\times150}{300}=50$.", working: "50", markCode: "M", part: "b" },
+    ],
+    finalAnswer: "$df=2$; expected 50",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s1-q5",
+    difficulty: "easy",
+    stem: "Explain the difference between (a) a chi-squared goodness-of-fit test, (b) a chi-squared test of independence, (c) a chi-squared test of association.",
+    lines: [
+      { reasoning: "GOF compares one categorical variable's frequencies to a claimed distribution; independence tests whether two variables in a contingency table are related; association is the same test framed as detecting dependence — independence and association are complementary null/alternative framings.", working: "three tests", markCode: "M" },
+      { reasoning: "State answer.", working: "as above", markCode: "A" },
+    ],
+    finalAnswer: "GOF: one variable vs model; independence/association: two variables in a table — same test, $H_0$ of independence vs $H_1$ of association",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s1-q6",
+    difficulty: "easy",
+    stem: "A contingency table has 3 rows and 4 columns. (a) Degrees of freedom. (b) General df formula.",
+    parts: [
+      { label: "a", prompt: "df", marks: 1 },
+      { label: "b", prompt: "Formula", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$df=(3-1)(4-1)=6$.", working: "df 6", markCode: "M", part: "a" },
+      { reasoning: "$df=(r-1)(c-1)$.", working: "$(r-1)(c-1)$", markCode: "M", part: "b" },
+    ],
+    finalAnswer: "$df=6$; $df=(r-1)(c-1)$",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s1-q7",
+    difficulty: "easy",
+    stem: "A chi-squared independence test gives $\\chi^2=9.8$ with 2 df. (a) Critical value at 5%. (b) Decision rule and conclusion.",
+    parts: [
+      { label: "a", prompt: "Critical value", marks: 1 },
+      { label: "b", prompt: "Decision", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Critical value $=5.99$.", working: "5.99", markCode: "M", part: "a" },
+      { reasoning: "Reject $H_0$ if $\\chi^2>5.99$; $9.8>5.99$ — reject; variables are associated.", working: "reject", markCode: "M", part: "b" },
+    ],
+    finalAnswer: "Critical value 5.99; $9.8>5.99$ — reject $H_0$; association present",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s1-q8",
+    difficulty: "easy",
+    stem: "Smoking status vs exercise (n = 160):\n\n| Status | Exercises | Does not | Total |\n|---|---:|---:|---:|\n| Smoker | 25 | 35 | 60 |\n| Non-smoker | 55 | 45 | 100 |\n| Total | 80 | 80 | 160 |\n\nExpected frequency for non-smokers who exercise regularly?",
+    lines: [
+      { reasoning: "$E=\\frac{100\\times80}{160}=50$.", working: "50", markCode: "M" },
+      { reasoning: "State answer.", working: "50", markCode: "A" },
+    ],
+    finalAnswer: "Expected frequency = 50",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s1-q9",
+    difficulty: "medium",
+    stem: "A chi-squared independence test gives p = 0.032. (a) Conclusion at 5%. (b) At 1%. (c) Interpret in context.",
+    parts: [
+      { label: "a", prompt: "5%", marks: 1 },
+      { label: "b", prompt: "1%", marks: 1 },
+      { label: "c", prompt: "Interpretation", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$0.032<0.05$ — reject $H_0$.", working: "reject", markCode: "M", part: "a" },
+      { reasoning: "$0.032>0.01$ — fail to reject at 1%.", working: "fail", markCode: "M", part: "b" },
+      { reasoning: "There is evidence of association at 5% but not strong enough at 1%; association does not imply causation.", working: "context", markCode: "M", part: "c" },
+    ],
+    finalAnswer: "Reject at 5%, fail at 1%; moderate evidence of association, not causation",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s1-q10",
+    difficulty: "medium",
+    stem: "Explain why a statistically significant association between two variables does not necessarily imply that one causes the other.",
+    lines: [
+      { reasoning: "Association can arise from confounding variables, reverse causation, or coincidence in sampling; the chi-squared test detects dependence, not direction or mechanism.", working: "confounding", markCode: "M" },
+      { reasoning: "State answer.", working: "as above", markCode: "A" },
+    ],
+    finalAnswer: "Confounding, reverse causation or chance can produce association without causation; chi-squared detects dependence only",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s2-q1",
+    difficulty: "medium",
+    stem: "Gender vs transport to school (n = 200):\n\n| Gender | Walking | Public | Private | Total |\n|---|---:|---:|---:|---:|\n| Male | 35 | 45 | 20 | 100 |\n| Female | 25 | 55 | 20 | 100 |\n| Total | 60 | 100 | 40 | 200 |\n\n(a) Expected frequencies. (b) Statistic. (c) df. (d) Test at 5%.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "df", marks: 1 },
+      { label: "d", prompt: "Decision", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Identical rows and equal row totals: $E=30,50,20$ for each gender.", working: "30,50,20 each", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=2\\left(\\frac{25}{30}+\\frac{25}{50}+0\\right)=2(0.833+0.5)=2.67$.", working: "$2.67$", markCode: "M", part: "b" },
+      { reasoning: "$df=(2-1)(3-1)=2$.", working: "df 2", markCode: "M", part: "c" },
+      { reasoning: "$2.67<5.99$ — fail to reject; no association detected.", working: "fail", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "Expected 30,50,20 each; $\\chi^2=2.67$, df 2 — fail to reject; no association",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s2-q2",
+    difficulty: "medium",
+    stem: "Department vs job satisfaction (n = 180):\n\n| Dept | Satisfied | Neutral | Dissatisfied | Total |\n|---|---:|---:|---:|---:|\n| Finance | 35 | 15 | 10 | 60 |\n| Marketing | 25 | 20 | 15 | 60 |\n| IT | 40 | 10 | 10 | 60 |\n| Total | 100 | 45 | 35 | 180 |\n\nTest independence at 5%.",
+    lines: [
+      { reasoning: "$E=33.33,15,11.67$ per row; $\\chi^2=8.26$; df 4, critical 9.49.", working: "$\\chi^2=8.26$", markCode: "M" },
+      { reasoning: "$8.26<9.49$ (p $\\approx0.082$) — fail to reject; satisfaction appears independent of department.", working: "fail", markCode: "A" },
+    ],
+    finalAnswer: "$\\chi^2=8.26$, df 4 — fail to reject at 5%; no significant association",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s2-q3",
+    difficulty: "medium",
+    stem: "Extracurricular participation vs performance (n = 220):\n\n| | High | Average | Low | Total |\n|---|---:|---:|---:|---:|\n| Participates | 60 | 50 | 20 | 130 |\n| Not | 25 | 35 | 30 | 90 |\n| Total | 85 | 85 | 50 | 220 |\n\n(a) Expected frequencies. (b) Statistic. (c) p-value. (d) Conclusion at 5%.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "p-value", marks: 1 },
+      { label: "d", prompt: "Conclusion", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Expected: 50.23, 50.23, 29.55 / 34.77, 34.77, 20.45.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=1.90+0.001+3.08+2.75+0.001+4.46\\approx12.19$.", working: "$12.19$", markCode: "M", part: "b" },
+      { reasoning: "df 2; p $\\approx0.0023$.", working: "0.0023", markCode: "M", part: "c" },
+      { reasoning: "p < 0.05 — reject; participation IS associated with performance.", working: "reject", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "$\\chi^2\\approx12.19$, df 2, p $\\approx0.002$ — reject; association present",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s2-q4",
+    difficulty: "medium",
+    stem: "Treatment type vs recovery (n = 180):\n\n| Treatment | Full | Partial | None | Total |\n|---|---:|---:|---:|---:|\n| A | 45 | 30 | 15 | 90 |\n| B | 30 | 35 | 25 | 90 |\n| Total | 75 | 65 | 40 | 180 |\n\nTest independence at 5%.",
+    lines: [
+      { reasoning: "$E=37.5,32.5,20$ per row; $\\chi^2=5.89$; df 2, critical 5.99.", working: "$\\chi^2=5.89$", markCode: "M" },
+      { reasoning: "$5.89<5.99$ (p $\\approx0.053$) — fail to reject, but borderline; no significant association at 5%.", working: "fail", markCode: "A" },
+    ],
+    finalAnswer: "$\\chi^2=5.89$, df 2 — fail to reject at 5% (borderline, p $\\approx0.053$)",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s2-q5",
+    difficulty: "medium",
+    stem: "Age group vs banking channel (n = 300):\n\n| Age | Mobile | Branch | Internet | Total |\n|---|---:|---:|---:|---:|\n| <25 | 60 | 15 | 25 | 100 |\n| 25–44 | 50 | 25 | 25 | 100 |\n| 45+ | 25 | 50 | 25 | 100 |\n| Total | 135 | 90 | 75 | 300 |\n\n(a) Expected frequencies. (b) Statistic. (c) Test at 1%.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Each row has total 100; $E=45,30,25$ per row.", working: "45,30,25 each", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=5+7.5+0+0.56+0.83+0+8.89+13.33+0=36.11$.", working: "$36.11$", markCode: "M", part: "b" },
+      { reasoning: "df 4, critical at 1% = 13.28; $36.11>13.28$ — reject; strong association.", working: "reject", markCode: "M", part: "c" },
+    ],
+    finalAnswer: "Expected 45,30,25 per row; $\\chi^2=36.11$, df 4 — reject at 1%; strong association",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s2-q6",
+    difficulty: "medium",
+    stem: "School type vs university admission (n = 420):\n\n| Type | Admitted | Not | Total |\n|---|---:|---:|---:|\n| Public | 120 | 80 | 200 |\n| Private | 100 | 40 | 140 |\n| International | 60 | 20 | 80 |\n| Total | 280 | 140 | 420 |\n\nTest association at 5%.",
+    lines: [
+      { reasoning: "$E$: public 133.3/66.7, private 93.3/46.7, international 53.3/26.7; $\\chi^2=7.93$; df 2.", working: "$\\chi^2=7.93$", markCode: "M" },
+      { reasoning: "$7.93>5.99$ (p $\\approx0.019$) — reject; admission rates differ by school type.", working: "reject", markCode: "A" },
+    ],
+    finalAnswer: "$\\chi^2=7.93$, df 2 — reject at 5%; school type associated with admission",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s2-q7",
+    difficulty: "medium",
+    stem: "Payment method vs age group (n = 300):\n\n| Age | Cash | Card | Mobile | Total |\n|---|---:|---:|---:|---:|\n| <30 | 20 | 30 | 50 | 100 |\n| 30–49 | 30 | 40 | 30 | 100 |\n| 50+ | 50 | 30 | 20 | 100 |\n| Total | 100 | 100 | 100 | 300 |\n\n(a) Expected. (b) Statistic. (c) df. (d) Test independence at 5%.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "df", marks: 1 },
+      { label: "d", prompt: "Decision", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "All margins equal: $E=33.33$ for every cell.", working: "33.33 each", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=\\frac{1778+445+278+445+44+44+278+44+178}{33.33}=30$.", working: "$30$", markCode: "M", part: "b" },
+      { reasoning: "$df=(3-1)(3-1)=4$.", working: "df 4", markCode: "M", part: "c" },
+      { reasoning: "$30>9.49$ — reject; payment method strongly associated with age.", working: "reject", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "Expected 33.33 each; $\\chi^2=30$, df 4 — reject; strong association",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s2-q8",
+    difficulty: "hard",
+    stem: "Exercise frequency vs sleep quality (n = 270):\n\n| Exercise | Good | Average | Poor | Total |\n|---|---:|---:|---:|---:|\n| Frequent | 55 | 25 | 10 | 90 |\n| Occasional | 35 | 40 | 15 | 90 |\n| Never | 15 | 30 | 45 | 90 |\n| Total | 105 | 95 | 70 | 270 |\n\nStatistic and test at 1%.",
+    lines: [
+      { reasoning: "$E=35,31.67,23.33$ per row; $\\chi^2=57.26$; df 4, critical at 1% = 13.28.", working: "$\\chi^2=57.26$", markCode: "M" },
+      { reasoning: "$57.26>13.28$ — reject; exercise frequency strongly associated with sleep quality.", working: "reject", markCode: "A" },
+    ],
+    finalAnswer: "$\\chi^2=57.26$, df 4 — reject at 1%; strong association between exercise and sleep",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s2-q9",
+    difficulty: "medium",
+    stem: "Gender vs subject preference (n = 240):\n\n| Gender | Sciences | Humanities | Business | Total |\n|---|---:|---:|---:|---:|\n| Male | 55 | 35 | 30 | 120 |\n| Female | 35 | 45 | 40 | 120 |\n| Total | 90 | 80 | 70 | 240 |\n\n(a) Expected. (b) Statistic. (c) p-value. (d) Interpret at 5%.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "p-value", marks: 1 },
+      { label: "d", prompt: "Interpretation", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Equal rows: $E=45,40,35$ each.", working: "45,40,35 each", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=2(2.222+0.625+0.714)=7.12$.", working: "$7.12$", markCode: "M", part: "b" },
+      { reasoning: "df 2; p $\\approx0.028$.", working: "0.028", markCode: "M", part: "c" },
+      { reasoning: "Reject at 5% — subject preference is associated with gender (but not necessarily causal).", working: "reject", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "$\\chi^2=7.12$, df 2, p $\\approx0.028$ — reject at 5%; association detected",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s2-q10",
+    difficulty: "medium",
+    stem: "A 4×3 independence test gives $\\chi^2=16.5$. (a) df. (b) Critical value at 5%. (c) Reject? (d) Conclusion in statistical terms.",
+    parts: [
+      { label: "a", prompt: "df", marks: 1 },
+      { label: "b", prompt: "Critical value", marks: 1 },
+      { label: "c", prompt: "Reject?", marks: 1 },
+      { label: "d", prompt: "Conclusion", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$df=(4-1)(3-1)=6$.", working: "df 6", markCode: "M", part: "a" },
+      { reasoning: "Critical value $=12.59$.", working: "12.59", markCode: "M", part: "b" },
+      { reasoning: "$16.5>12.59$ — reject $H_0$.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "There is sufficient evidence at 5% that the row and column variables are not independent.", working: "conclusion", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "df 6, critical 12.59; $16.5>12.59$ — reject; variables are dependent",
+  }),
+];
+
+const t24b: Question[] = [
+  ansQ({
+    id: "bank-u11-ind-s3-q1",
+    difficulty: "hard",
+    stem: "Income vs internet access (n = 300):\n\n| Income | Has | No | Total |\n|---|---:|---:|---:|\n| Low | 35 | 65 | 100 |\n| Middle | 70 | 30 | 100 |\n| High | 90 | 10 | 100 |\n| Total | 195 | 105 | 300 |\n\n(a) Expected frequencies. (b) Statistic. (c) Test at 1%. (d) Practical meaning.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+      { label: "d", prompt: "Meaning", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Column totals 195, 105; $E$: 65, 35 per row.", working: "65, 35 each", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=13.85+25.71+0.39+0.71+9.62+17.86=68.13$.", working: "$68.13$", markCode: "M", part: "b" },
+      { reasoning: "df 2, critical 9.21; $68.13>9.21$ — reject; strong association.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "Internet access rises sharply with income: only 35% of low-income households have access vs 90% of high-income.", working: "income gradient", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "$\\chi^2=68.13$, df 2 — reject at 1%; internet access strongly increases with income",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s3-q2",
+    difficulty: "hard",
+    stem: "Study mode vs exam outcome (n = 440):\n\n| Mode | Pass | Fail | Total |\n|---|---:|---:|---:|\n| Full-time | 150 | 30 | 180 |\n| Part-time | 90 | 50 | 140 |\n| Online | 80 | 40 | 120 |\n| Total | 320 | 120 | 440 |\n\nTest independence at 5%.",
+    lines: [
+      { reasoning: "$E$: 130.9/49.1, 101.8/38.2, 87.3/32.7; $\\chi^2=2.78+7.42+1.37+3.66+0.61+1.62=17.46$; df 2.", working: "$\\chi^2=17.46$", markCode: "M" },
+      { reasoning: "$17.46>5.99$ (p $\\approx0.0002$) — reject; study mode associated with outcome. Full-time has highest pass rate (83%).", working: "reject", markCode: "A" },
+    ],
+    finalAnswer: "$\\chi^2=17.46$, df 2 — reject; study mode associated with exam outcome",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s3-q3",
+    difficulty: "hard",
+    stem: "Region vs healthcare access (n = 450):\n\n| Region | Easy | Moderate | Difficult | Total |\n|---|---:|---:|---:|---:|\n| Urban | 100 | 50 | 20 | 170 |\n| Rural | 45 | 65 | 40 | 150 |\n| Peri-urban | 60 | 50 | 20 | 130 |\n| Total | 205 | 165 | 80 | 450 |\n\n(a) Expected frequencies. (b) Statistic. (c) p-value. (d) Interpret at 5%.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "p-value", marks: 1 },
+      { label: "d", prompt: "Interpretation", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$E$: urban 77.4/62.3/30.2, rural 68.3/55/26.7, peri-urban 59.2/47.7/23.1.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=6.57+2.44+3.46+7.97+1.82+6.67+0.01+0.11+0.42=29.46$.", working: "$29.46$", markCode: "M", part: "b" },
+      { reasoning: "df 4; p $\\approx0.000006$.", working: "0.000006", markCode: "M", part: "c" },
+      { reasoning: "Strongly reject — rural residents face markedly worse healthcare access than urban.", working: "reject", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "$\\chi^2=29.46$, df 4, p $\\approx0.000006$ — reject; access strongly depends on region",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s3-q4",
+    difficulty: "hard",
+    stem: "Gender vs professional-development participation (n = 250):\n\n| Gender | Participated | Did not | Total |\n|---|---:|---:|---:|\n| Male | 75 | 45 | 120 |\n| Female | 95 | 35 | 130 |\n| Total | 170 | 80 | 250 |\n\n(a) Expected frequencies. (b) Statistic. (c) Test at 5%. (d) Is the participation difference significant?",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+      { label: "d", prompt: "Significant?", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$E$: male 81.6/38.4, female 88.4/41.6.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=0.53+1.13+0.49+1.05=3.21$.", working: "$3.21$", markCode: "M", part: "b" },
+      { reasoning: "df 1, critical 3.84; $3.21<3.84$ — fail to reject.", working: "fail", markCode: "M", part: "c" },
+      { reasoning: "No — observed rates (62.5% male vs 73.1% female) are not significantly different at 5%.", working: "not significant", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "$\\chi^2=3.21$, df 1 — fail to reject; participation difference not significant at 5%",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s3-q5",
+    difficulty: "hard",
+    stem: "Age group vs loan approval (n = 400):\n\n| Age | Approved | Rejected | Total |\n|---|---:|---:|---:|\n| 18–29 | 45 | 55 | 100 |\n| 30–44 | 70 | 30 | 100 |\n| 45–59 | 80 | 20 | 100 |\n| 60+ | 65 | 35 | 100 |\n| Total | 260 | 140 | 400 |\n\nTest association at 1%.",
+    lines: [
+      { reasoning: "$E=65,35$ per row; $\\chi^2=6.15+11.43+0.39+0.71+3.46+6.43+0+0=28.57$; df 3.", working: "$\\chi^2=28.57$", markCode: "M" },
+      { reasoning: "df 3, critical at 1% = 11.34; $28.57>11.34$ — reject; approval strongly depends on age.", working: "reject", markCode: "A" },
+    ],
+    finalAnswer: "$\\chi^2=28.57$, df 3 — reject at 1%; loan approval strongly associated with age",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s3-q6",
+    difficulty: "hard",
+    stem: "Study time vs performance (n = 300):\n\n| Time | High | Average | Low | Total |\n|---|---:|---:|---:|---:|\n| <1h | 15 | 35 | 50 | 100 |\n| 1–3h | 40 | 45 | 15 | 100 |\n| >3h | 65 | 25 | 10 | 100 |\n| Total | 120 | 105 | 75 | 300 |\n\n(a) Statistic. (b) df. (c) Test at 5%. (d) Pattern in the data.",
+    parts: [
+      { label: "a", prompt: "Statistic", marks: 1 },
+      { label: "b", prompt: "df", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+      { label: "d", prompt: "Pattern", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$E=40,35,25$ per row; $\\chi^2=15.63+0+25+0+2.86+4+15.63+2.86+9=74.96$.", working: "$74.96$", markCode: "M", part: "a" },
+      { reasoning: "$df=(3-1)(3-1)=4$.", working: "df 4", markCode: "M", part: "b" },
+      { reasoning: "$74.96>9.49$ — reject; strong association.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "Clear gradient: more study time shifts students from low toward high performance.", working: "gradient", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "$\\chi^2=74.96$, df 4 — reject; strong positive association between study time and performance",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s3-q7",
+    difficulty: "hard",
+    stem: "Age vs treatment outcome (n = 300):\n\n| Age | Recovered | Improving | Not | Total |\n|---|---:|---:|---:|---:|\n| <30 | 60 | 25 | 15 | 100 |\n| 30–59 | 45 | 35 | 20 | 100 |\n| 60+ | 25 | 40 | 35 | 100 |\n| Total | 130 | 100 | 70 | 300 |\n\nTest independence at 5% and interpret.",
+    lines: [
+      { reasoning: "$E=43.33,33.33,23.33$ per row; $\\chi^2=6.41+2.08+2.98+0.06+0.08+0.48+7.76+1.33+5.83=27.02$; df 4.", working: "$\\chi^2=27.02$", markCode: "M" },
+      { reasoning: "$27.02>9.49$ — reject; recovery clearly declines with age (60% under-30s recover vs 25% of 60+).", working: "reject", markCode: "A" },
+    ],
+    finalAnswer: "$\\chi^2=27.02$, df 4 — reject; outcome strongly associated with age",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s3-q8",
+    difficulty: "hard",
+    stem: "Employment sector vs qualification (n = 360):\n\n| Sector | Sec | Dip | Deg | Postgrad | Total |\n|---|---:|---:|---:|---:|---:|\n| Government | 20 | 35 | 45 | 20 | 120 |\n| Private | 35 | 40 | 35 | 10 | 120 |\n| Self-emp | 45 | 30 | 35 | 10 | 120 |\n| Total | 100 | 105 | 115 | 40 | 360 |\n\n(a) Expected. (b) Statistic. (c) df. (d) Test at 1%.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "df", marks: 1 },
+      { label: "d", prompt: "Decision", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Equal rows: $E=33.33,35,38.33,13.33$ each.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=5.33+0+1.16+3.33+0.08+0.71+0.29+0.83+4.08+0.71+0.29+0.83=17.67$.", working: "$17.67$", markCode: "M", part: "b" },
+      { reasoning: "$df=(3-1)(4-1)=6$.", working: "df 6", markCode: "M", part: "c" },
+      { reasoning: "Critical at 1% = 16.81; $17.67>16.81$ — reject; sector associated with qualification.", working: "reject", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "$\\chi^2=17.67$, df 6 — reject at 1%; sector and qualification associated",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s3-q9",
+    difficulty: "hard",
+    stem: "Phone OS vs age group (n = 300):\n\n| Age | Android | iOS | Other | Total |\n|---|---:|---:|---:|---:|\n| <25 | 80 | 15 | 5 | 100 |\n| 25–44 | 60 | 35 | 5 | 100 |\n| 45+ | 45 | 45 | 10 | 100 |\n| Total | 185 | 95 | 20 | 300 |\n\n(a) Statistic. (b) df. (c) Test at 5%. (d) Why might small expected frequencies matter?",
+    parts: [
+      { label: "a", prompt: "Statistic", marks: 1 },
+      { label: "b", prompt: "df", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+      { label: "d", prompt: "Small E", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$E$: 61.67, 31.67, 6.67 per row; $\\chi^2=5.45+8.77+0.42+0.05+0.35+0.42+4.51+5.61+1.67=27.24$.", working: "$27.24$", markCode: "M", part: "a" },
+      { reasoning: "$df=4$.", working: "df 4", markCode: "M", part: "b" },
+      { reasoning: "$27.24>9.49$ — reject; OS choice strongly associated with age.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "Expected 'Other' counts are only 6.67 — below the rule-of-thumb 5 per cell boundary, so the chi-squared approximation is less reliable; merging categories would help.", working: "E<5 caveat", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "$\\chi^2=27.24$, df 4 — reject; small expected counts in 'Other' column warrant caution",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s3-q10",
+    difficulty: "hard",
+    stem: "A 3×4 independence test gives $\\chi^2=18.7$. (a) df. (b) p-value. (c) Test at 5%. (d) Why doesn't the statistic alone show strength or direction of association?",
+    parts: [
+      { label: "a", prompt: "df", marks: 1 },
+      { label: "b", prompt: "p-value", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+      { label: "d", prompt: "Why not", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$df=(3-1)(4-1)=6$.", working: "df 6", markCode: "M", part: "a" },
+      { reasoning: "p $\\approx0.0047$.", working: "0.0047", markCode: "M", part: "b" },
+      { reasoning: "$18.7>12.59$ — reject at 5%.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "The statistic aggregates all cells; strength needs Cramér's V and direction needs examining which cells deviate.", working: "aggregate", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "df 6, p $\\approx0.0047$ — reject; statistic shows significance, not strength or direction",
+  }),
+];
+
+const t24c: Question[] = [
+  ansQ({
+    id: "bank-u11-ind-s4-q1",
+    difficulty: "hard",
+    stem: "School location vs maths achievement (n = 720):\n\n| Location | High | Average | Low | Total |\n|---|---:|---:|---:|---:|\n| Urban | 120 | 90 | 30 | 240 |\n| Rural | 60 | 100 | 80 | 240 |\n| Peri-urban | 90 | 100 | 50 | 240 |\n| Total | 270 | 290 | 160 | 720 |\n\n(a) Expected. (b) Statistic. (c) df. (d) Test at 1%. (e) Cells contributing most.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "df", marks: 1 },
+      { label: "d", prompt: "Decision", marks: 1 },
+      { label: "e", prompt: "Largest cells", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Equal rows: $E=90,96.67,53.33$ each.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=10+0.46+10.21+10+0.12+13.33+0+0.12+0.21=44.44$.", working: "$44.44$", markCode: "M", part: "b" },
+      { reasoning: "$df=4$.", working: "df 4", markCode: "M", part: "c" },
+      { reasoning: "$44.44>13.28$ — reject at 1%; achievement strongly depends on location.", working: "reject", markCode: "M", part: "d" },
+      { reasoning: "Largest contributions: rural-low (13.33), urban-high (10), rural-high (10), urban-low (10.2) — rural schools underperform at the top end.", working: "rural cells", markCode: "M", part: "e" },
+    ],
+    finalAnswer: "$\\chi^2=44.44$, df 4 — reject at 1%; rural schools show markedly lower achievement",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s4-q2",
+    difficulty: "hard",
+    stem: "Employment type vs loan repayment (n = 620):\n\n| Type | Repaid | Late | Defaulted | Total |\n|---|---:|---:|---:|---:|\n| Permanent | 180 | 40 | 20 | 240 |\n| Contract | 100 | 60 | 40 | 200 |\n| Self-emp | 70 | 55 | 55 | 180 |\n| Total | 350 | 155 | 115 | 620 |\n\n(a) Expected. (b) Statistic. (c) Test at 5%. (d) Why not causal?",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+      { label: "d", prompt: "Causation?", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$E$: 135.5/60/44.5, 112.9/50/37.1, 101.6/45/33.4.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=14.63+6.67+13.50+1.48+2+0.23+9.84+2.22+13.99=64.55$.", working: "$64.55$", markCode: "M", part: "b" },
+      { reasoning: "df 4; $64.55>9.49$ — reject; repayment strongly depends on employment type.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "Confounders (income, credit history, loan size) may drive both employment type and repayment; association is not proof of causation.", working: "confounding", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "$\\chi^2=64.55$, df 4 — reject; strong association but confounding prevents causal claims",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s4-q3",
+    difficulty: "hard",
+    stem: "Vaccination status vs illness (n = 500):\n\n| Status | Illness | No illness | Total |\n|---|---:|---:|---:|\n| Vaccinated | 35 | 265 | 300 |\n| Not | 75 | 125 | 200 |\n| Total | 110 | 390 | 500 |\n\n(a) Expected. (b) Statistic. (c) p-value. (d) Test at 1%. (e) Illness rates and odds ratio.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "p-value", marks: 1 },
+      { label: "d", prompt: "Decision", marks: 1 },
+      { label: "e", prompt: "Rates & OR", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$E$: vaccinated 66/234, not vaccinated 44/156.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=14.56+4.11+21.84+6.16=46.67$.", working: "$46.67$", markCode: "M", part: "b" },
+      { reasoning: "df 1; p $\\approx0.000000008$.", working: "8e-9", markCode: "M", part: "c" },
+      { reasoning: "$46.67>6.63$ — reject at 1%; vaccination strongly associated with illness occurrence.", working: "reject", markCode: "M", part: "d" },
+      { reasoning: "Rates: $35/300=11.7\\%$ vs $75/200=37.5\\%$; $OR=\\frac{35\\times125}{265\\times75}=\\frac{4375}{19875}\\approx0.22$ — vaccinated have about a fifth of the odds.", working: "0.22", markCode: "M", part: "e" },
+    ],
+    finalAnswer: "$\\chi^2=46.67$, df 1 — reject at 1%; illness rates 11.7% vs 37.5%, OR $\\approx0.22$",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s4-q4",
+    difficulty: "hard",
+    stem: "Delivery method vs satisfaction (n = 450):\n\n| Method | Very sat | Sat | Neutral | Dissat | Total |\n|---|---:|---:|---:|---:|---:|\n| Standard | 35 | 55 | 40 | 20 | 150 |\n| Express | 60 | 55 | 25 | 10 | 150 |\n| Collection | 45 | 50 | 35 | 20 | 150 |\n| Total | 140 | 160 | 100 | 50 | 450 |\n\n(a) Expected. (b) Statistic. (c) df. (d) Test at 5%. (e) Does satisfaction differ?",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "df", marks: 1 },
+      { label: "d", prompt: "Decision", marks: 1 },
+      { label: "e", prompt: "Differ?", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Equal rows: $E=46.67,53.33,33.33,16.67$ each.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=2.92+0.05+1.33+0.67+3.81+0.05+2.08+2.67+0.06+0.21+0.08+0.67=14.60$.", working: "$14.60$", markCode: "M", part: "b" },
+      { reasoning: "$df=(3-1)(4-1)=6$.", working: "df 6", markCode: "M", part: "c" },
+      { reasoning: "$14.60>12.59$ — reject at 5% (p $\\approx0.024$).", working: "reject", markCode: "M", part: "d" },
+      { reasoning: "Yes — express delivery shifts mass toward 'very satisfied' while collection is middling.", working: "yes", markCode: "M", part: "e" },
+    ],
+    finalAnswer: "$\\chi^2=14.60$, df 6 — reject at 5%; satisfaction differs across delivery methods",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s4-q5",
+    difficulty: "hard",
+    stem: "Income vs online-learning participation (n = 450):\n\n| Income | High | Moderate | Low | Total |\n|---|---:|---:|---:|---:|\n| Low | 25 | 45 | 80 | 150 |\n| Middle | 55 | 65 | 30 | 150 |\n| High | 85 | 45 | 20 | 150 |\n| Total | 165 | 155 | 130 | 450 |\n\n(a) Statistic. (b) Test at 1%. (c) Cell contributions. (d) Main departures.",
+    parts: [
+      { label: "a", prompt: "Statistic", marks: 1 },
+      { label: "b", prompt: "Decision", marks: 1 },
+      { label: "c", prompt: "Contributions", marks: 1 },
+      { label: "d", prompt: "Departures", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$E=55,51.67,43.33$ per row; $\\chi^2=16.36+0.86+31.03+0+3.44+4.10+16.36+0.86+12.56=85.58$.", working: "$85.58$", markCode: "M", part: "a" },
+      { reasoning: "df 4, critical 13.28 — reject decisively at 1%.", working: "reject", markCode: "M", part: "b" },
+      { reasoning: "Contributions: low-low 31.0, low-high 16.4, high-high 16.4, high-low 12.6 dominate.", working: "listed", markCode: "M", part: "c" },
+      { reasoning: "Participation rises steeply with income: high-income households are far more likely to participate highly and far less likely to participate little.", working: "income gradient", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "$\\chi^2=85.58$, df 4 — reject at 1%; participation strongly increases with income",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s4-q6",
+    difficulty: "hard",
+    stem: "Gender vs career preference (n = 500):\n\n| Gender | Eng | Med | Bus | Edu | Total |\n|---|---:|---:|---:|---:|---:|\n| Male | 100 | 45 | 65 | 40 | 250 |\n| Female | 55 | 100 | 50 | 45 | 250 |\n| Total | 155 | 145 | 115 | 85 | 500 |\n\n(a) Expected. (b) Statistic. (c) df. (d) Test at 5%. (e) Limits of interpretation.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "df", marks: 1 },
+      { label: "d", prompt: "Decision", marks: 1 },
+      { label: "e", prompt: "Limits", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Equal rows: $E=77.5,72.5,57.5,42.5$ each.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=6.53+10.43+0.98+0.15\\times2=36.18$.", working: "$36.18$", markCode: "M", part: "b" },
+      { reasoning: "$df=(2-1)(4-1)=3$.", working: "df 3", markCode: "M", part: "c" },
+      { reasoning: "$36.18>7.81$ — reject; career preference strongly associated with gender.", working: "reject", markCode: "M", part: "d" },
+      { reasoning: "Association may reflect socialisation, self-selection, or other confounders — it does not show gender determines preference.", working: "confounding", markCode: "M", part: "e" },
+    ],
+    finalAnswer: "$\\chi^2=36.18$, df 3 — reject; strong association but confounded, not deterministic",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s4-q7",
+    difficulty: "hard",
+    stem: "Exercise vs sleep tested in two populations (n = 200 each):\n\n**A**: regular 80/20, irregular 50/50 (good/poor). **B**: regular 60/40, irregular 45/55.\n\n(a) Test A at 5%. (b) Test B at 5%. (c) Compare. (d) Why doesn't differing significance prove the associations differ?",
+    parts: [
+      { label: "a", prompt: "Test A", marks: 1 },
+      { label: "b", prompt: "Test B", marks: 1 },
+      { label: "c", prompt: "Compare", marks: 1 },
+      { label: "d", prompt: "Why not proof", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "A: $\\chi^2=19.78$, df 1, p $\\approx0.000009$ — reject strongly.", working: "reject", markCode: "M", part: "a" },
+      { reasoning: "B: $\\chi^2=4.51$, df 1, p $\\approx0.034$ — reject at 5%, borderline.", working: "reject", markCode: "M", part: "b" },
+      { reasoning: "Both significant; A's association is stronger ($V_A=0.31$ vs $V_B=0.15$).", working: "A stronger", markCode: "M", part: "c" },
+      { reasoning: "Each test is separate; proving the two associations differ needs a test of interaction (e.g. comparing effect sizes with a formal test), not just separate decisions.", working: "interaction", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "A: $\\chi^2=19.78$ reject; B: $\\chi^2=4.51$ reject; A stronger ($V=0.31$ vs 0.15) — but separate tests don't prove a difference",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s4-q8",
+    difficulty: "hard",
+    stem: "Digital-resource access vs exam outcome (n = 600):\n\n| Access | Distinction | Pass | Fail | Total |\n|---|---:|---:|---:|---:|\n| High | 100 | 70 | 30 | 200 |\n| Moderate | 60 | 100 | 40 | 200 |\n| Low | 25 | 75 | 100 | 200 |\n| Total | 185 | 245 | 170 | 600 |\n\n(a) Expected. (b) Statistic. (c) Test at 1%. (d) Main pattern. (e) Two confounders.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+      { label: "d", prompt: "Pattern", marks: 1 },
+      { label: "e", prompt: "Confounders", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Equal rows: $E=61.67,81.67,56.67$ each.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=23.83+1.67+12.55+0.05+4.12+4.90+21.80+0.54+33.14=102.59$.", working: "$102.59$", markCode: "M", part: "b" },
+      { reasoning: "df 4; $102.59>13.28$ — reject decisively at 1%.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "Strong gradient: high access triples the distinction rate vs low access (50% vs 12.5%).", working: "gradient", markCode: "M", part: "d" },
+      { reasoning: "Possible confounders: household income/SES, prior academic ability, or school resources that affect both access and performance.", working: "SES, ability", markCode: "M", part: "e" },
+    ],
+    finalAnswer: "$\\chi^2=102.59$, df 4 — reject at 1%; access strongly predicts performance, but confounders possible",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s4-q9",
+    difficulty: "hard",
+    stem: "Region vs banking access (n = 750):\n\n| Region | Bank | Mobile only | None | Total |\n|---|---:|---:|---:|---:|\n| Urban | 160 | 70 | 20 | 250 |\n| Rural | 90 | 120 | 40 | 250 |\n| Peri-urban | 130 | 90 | 30 | 250 |\n| Total | 380 | 280 | 90 | 750 |\n\n(a) Expected. (b) Statistic. (c) p-value. (d) Test at 5%. (e) Cramér's V.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "p-value", marks: 1 },
+      { label: "d", prompt: "Decision", marks: 1 },
+      { label: "e", prompt: "Cramér's V", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Equal rows: $E=126.67,93.33,30$ each.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=8.77+5.83+3.33+10.61+7.62+3.33+0.09+0.12+0=39.71$.", working: "$39.71$", markCode: "M", part: "b" },
+      { reasoning: "df 4; p $\\approx0.00000005$.", working: "5e-8", markCode: "M", part: "c" },
+      { reasoning: "$39.71>9.49$ — reject; access strongly depends on region.", working: "reject", markCode: "M", part: "d" },
+      { reasoning: "$V=\\sqrt{\\frac{39.71}{750\\times\\min(2,2)}}=\\sqrt{\\frac{39.71}{1500}}=\\sqrt{0.0265}\\approx0.163$ — weak-to-moderate strength.", working: "$V\\approx0.163$", markCode: "M", part: "e" },
+    ],
+    finalAnswer: "$\\chi^2=39.71$, df 4 — reject; $V\\approx0.163$ indicates weak-to-moderate association",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s4-q10",
+    difficulty: "hard",
+    stem: "A 4×5 independence test gives $\\chi^2=28.6$ with n = 600. (a) df. (b) p-value. (c) Test at 1%. (d) Cramér's V. (e) Strength of association.",
+    parts: [
+      { label: "a", prompt: "df", marks: 1 },
+      { label: "b", prompt: "p-value", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+      { label: "d", prompt: "Cramér's V", marks: 1 },
+      { label: "e", prompt: "Strength", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$df=(4-1)(5-1)=12$.", working: "df 12", markCode: "M", part: "a" },
+      { reasoning: "p $\\approx0.0045$.", working: "0.0045", markCode: "M", part: "b" },
+      { reasoning: "$28.6>24.72$ (critical at 1%, df 12) — reject at 1%.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "$V=\\sqrt{\\frac{28.6}{600\\times\\min(3,4)}}=\\sqrt{\\frac{28.6}{1800}}=\\sqrt{0.0159}\\approx0.126$.", working: "$V\\approx0.126$", markCode: "M", part: "d" },
+      { reasoning: "$V\\approx0.13$ — weak association despite high significance; large n detects small departures.", working: "weak", markCode: "M", part: "e" },
+    ],
+    finalAnswer: "df 12, p $\\approx0.0045$ — reject at 1%; $V\\approx0.126$ — weak association",
+  }),
+];
+
+const t24d: Question[] = [
+  ansQ({
+    id: "bank-u11-ind-s5-q1",
+    difficulty: "hard",
+    stem: "Education level vs employment status (n = 800):\n\n| Education | Employed | Unemployed | Further study | Total |\n|---|---:|---:|---:|---:|\n| Secondary | 80 | 70 | 50 | 200 |\n| Diploma | 120 | 40 | 40 | 200 |\n| Degree | 150 | 20 | 30 | 200 |\n| Postgrad | 160 | 10 | 30 | 200 |\n| Total | 510 | 140 | 150 | 800 |\n\n(a) Expected. (b) Statistic. (c) df. (d) Test at 1%. (e) Cramér's V. (f) Strength.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "df", marks: 1 },
+      { label: "d", prompt: "Decision", marks: 1 },
+      { label: "e", prompt: "Cramér's V", marks: 1 },
+      { label: "f", prompt: "Strength", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Equal rows: $E=127.5,35,37.5$ each.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=17.70+35+4.17+0.44+0.71+0.17+3.97+6.43+1.50+8.28+17.86+1.50=97.73$.", working: "$97.73$", markCode: "M", part: "b" },
+      { reasoning: "$df=(4-1)(3-1)=6$.", working: "df 6", markCode: "M", part: "c" },
+      { reasoning: "$97.73>16.81$ — reject decisively at 1%.", working: "reject", markCode: "M", part: "d" },
+      { reasoning: "$V=\\sqrt{\\frac{97.73}{800\\times2}}=\\sqrt{0.0611}\\approx0.247$.", working: "$V\\approx0.247$", markCode: "M", part: "e" },
+      { reasoning: "Moderate association — higher education clearly shifts outcomes toward employment.", working: "moderate", markCode: "M", part: "f" },
+    ],
+    finalAnswer: "$\\chi^2=97.73$, df 6, $V\\approx0.247$ — reject; moderate association between education and employment",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s5-q2",
+    difficulty: "hard",
+    stem: "Gender vs learning mode across 3 schools (n = 480):\n\n| School | M-online | M-class | F-online | F-class |\n|---|---:|---:|---:|---:|\n| A | 35 | 45 | 40 | 40 |\n| B | 50 | 30 | 45 | 35 |\n| C | 25 | 55 | 30 | 50 |\n\n(a) Construct the gender × mode table. (b) Expected. (c) Chi-squared test. (d) Why might pooling conceal school differences?",
+    parts: [
+      { label: "a", prompt: "Table", marks: 1 },
+      { label: "b", prompt: "Expected", marks: 1 },
+      { label: "c", prompt: "Test", marks: 1 },
+      { label: "d", prompt: "Pooling", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Pooled: Male online 110, class 130; Female online 115, class 125 (N = 480).", working: "2×2", markCode: "M", part: "a" },
+      { reasoning: "$E=112.5,127.5$ per row.", working: "listed", markCode: "M", part: "b" },
+      { reasoning: "$\\chi^2=0.056+0.049\\times2=0.21$; df 1 — fail to reject; no overall association.", working: "fail", markCode: "M", part: "c" },
+      { reasoning: "Schools may have different gender ratios or mode preferences; aggregating can mask Simpson's-paradox-style reversals — test each school separately.", working: "Simpson's", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "Pooled $\\chi^2=0.21$, df 1 — fail to reject; pooling may hide school-level associations",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s5-q3",
+    difficulty: "hard",
+    stem: "Exposure vs disease (n = 500):\n\n| Exposure | Disease | No disease | Total |\n|---|---:|---:|---:|\n| Exposed | 90 | 110 | 200 |\n| Not | 45 | 255 | 300 |\n| Total | 135 | 365 | 500 |\n\n(a) Expected. (b) Statistic. (c) Test at 1%. (d) Odds ratio. (e) Why no causation?",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+      { label: "d", prompt: "OR", marks: 1 },
+      { label: "e", prompt: "Causation", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "$E$: exposed 54/146, not exposed 81/219.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=24+8.88+16+5.92=54.80$.", working: "$54.80$", markCode: "M", part: "b" },
+      { reasoning: "df 1; $54.80>6.63$ — reject at 1%; strong association.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "$OR=\\frac{90\\times255}{110\\times45}=\\frac{22950}{4950}\\approx4.64$ — exposed have ~4.6× the odds of disease.", working: "4.64", markCode: "M", part: "d" },
+      { reasoning: "Exposure could correlate with other risk factors; the observational design cannot establish causation.", working: "observational", markCode: "M", part: "e" },
+    ],
+    finalAnswer: "$\\chi^2=54.80$, df 1 — reject; OR $\\approx4.64$, but association is not causal",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s5-q4",
+    difficulty: "hard",
+    stem: "Teaching intervention vs outcomes across 3 schools:\n\n| School | Int-pass | Int-fail | Ctrl-pass | Ctrl-fail |\n|---|---:|---:|---:|---:|\n| A | 75 | 25 | 65 | 35 |\n| B | 60 | 40 | 55 | 45 |\n| C | 85 | 15 | 70 | 30 |\n\n(a) Combined 2×2 table. (b) Expected. (c) Chi-squared test. (d) Why consider school-level differences?",
+    parts: [
+      { label: "a", prompt: "Table", marks: 1 },
+      { label: "b", prompt: "Expected", marks: 1 },
+      { label: "c", prompt: "Test", marks: 1 },
+      { label: "d", prompt: "School-level", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Pooled: intervention pass 220, fail 80; control pass 190, fail 110 (N = 600).", working: "2×2", markCode: "M", part: "a" },
+      { reasoning: "$E=205,95$ per row.", working: "205, 95", markCode: "M", part: "b" },
+      { reasoning: "$\\chi^2=1.10+2.37\\times2=6.93$; df 1; p $\\approx0.0085$ — reject at 1%; intervention associated with passing.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "Pass rates differ by school and intervention uptake may vary; separate tests check whether the effect is consistent or driven by one school.", working: "heterogeneity", markCode: "M", part: "d" },
+    ],
+    finalAnswer: "Pooled $\\chi^2=6.93$, df 1 — reject at 1%; but school-level heterogeneity should be checked",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s5-q5",
+    difficulty: "hard",
+    stem: "Income vs educational funding (n = 600):\n\n| Income | Household | Gov't | Scholarships | Loans | Total |\n|---|---:|---:|---:|---:|---:|\n| Low | 40 | 70 | 25 | 65 | 200 |\n| Middle | 90 | 45 | 40 | 25 | 200 |\n| High | 135 | 15 | 40 | 10 | 200 |\n| Total | 265 | 130 | 105 | 100 | 600 |\n\n(a) Expected. (b) Statistic. (c) df. (d) Test at 1%. (e) Cramér's V. (f) Interpretation.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "df", marks: 1 },
+      { label: "d", prompt: "Decision", marks: 1 },
+      { label: "e", prompt: "Cramér's V", marks: 1 },
+      { label: "f", prompt: "Interpretation", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Equal rows: $E=88.33,43.33,35,33.33$ each.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=26.45+16.41+2.86+30.08+0.03+0.06+0.71+2.08+24.65+18.53+0.71+16.33=138.92$.", working: "$138.92$", markCode: "M", part: "b" },
+      { reasoning: "$df=(3-1)(4-1)=6$.", working: "df 6", markCode: "M", part: "c" },
+      { reasoning: "$138.92>16.81$ — reject decisively at 1%.", working: "reject", markCode: "M", part: "d" },
+      { reasoning: "$V=\\sqrt{\\frac{138.92}{600\\times2}}=\\sqrt{0.1158}\\approx0.34$.", working: "$V\\approx0.34$", markCode: "M", part: "e" },
+      { reasoning: "Moderate-to-strong association: low-income households rely on loans/government support while high-income self-fund — statistically and practically significant.", working: "moderate-strong", markCode: "M", part: "f" },
+    ],
+    finalAnswer: "$\\chi^2=138.92$, df 6, $V\\approx0.34$ — reject; strong practical association between income and funding source",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s5-q6",
+    difficulty: "hard",
+    stem: "Age group vs AI-assistant use (n = 800):\n\n| Age | Regular | Occasional | Never | Total |\n|---|---:|---:|---:|---:|\n| <18 | 90 | 70 | 40 | 200 |\n| 18–25 | 120 | 55 | 25 | 200 |\n| 26–40 | 75 | 65 | 60 | 200 |\n| 40+ | 35 | 65 | 100 | 200 |\n| Total | 320 | 255 | 225 | 800 |\n\n(a) Expected. (b) Statistic. (c) Test at 5%. (d) Cramér's V. (e) Largest departures. (f) Two limitations.",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+      { label: "d", prompt: "Cramér's V", marks: 1 },
+      { label: "e", prompt: "Departures", marks: 1 },
+      { label: "f", prompt: "Limitations", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Equal rows: $E=80,63.75,56.25$ each.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=1.25+0.61+4.69+20+1.20+17.36+0.31+0.03+0.25+25.31+0.03+34.03=105.07$.", working: "$105.07$", markCode: "M", part: "b" },
+      { reasoning: "df 6; $105.07>12.59$ — reject at 5%.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "$V=\\sqrt{\\frac{105.07}{800\\times2}}=\\sqrt{0.0657}\\approx0.256$.", working: "$V\\approx0.256$", markCode: "M", part: "d" },
+      { reasoning: "Largest departures: 40+ never-used (34.0), 18–25 regular (20), 40+ regular (25.3) — usage declines sharply with age.", working: "age gradient", markCode: "M", part: "e" },
+      { reasoning: "Self-reported usage may be biased; age groups are broad; association may reflect access/confounding rather than attitude.", working: "limitations", markCode: "M", part: "f" },
+    ],
+    finalAnswer: "$\\chi^2=105.07$, df 6, $V\\approx0.256$ — reject; strong age gradient in AI-assistant adoption",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s5-q7",
+    difficulty: "hard",
+    stem: "Employment status vs health insurance (n = 600):\n\n| Status | Insured | Not | Total |\n|---|---:|---:|---:|\n| Formal | 180 | 20 | 200 |\n| Informal | 90 | 110 | 200 |\n| Unemployed | 35 | 165 | 200 |\n| Total | 305 | 295 | 600 |\n\n(a) Expected. (b) Statistic. (c) Test at 1%. (d) Cramér's V. (e) Why must all groups be adequately represented?",
+    parts: [
+      { label: "a", prompt: "Expected", marks: 1 },
+      { label: "b", prompt: "Statistic", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+      { label: "d", prompt: "Cramér's V", marks: 1 },
+      { label: "e", prompt: "Representation", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Equal rows: $E=101.67,98.33$ each.", working: "listed", markCode: "M", part: "a" },
+      { reasoning: "$\\chi^2=60.36+62.40+1.34+1.38+43.72+45.20=214.39$.", working: "$214.39$", markCode: "M", part: "b" },
+      { reasoning: "df 2; $214.39>9.21$ — reject decisively at 1%.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "$V=\\sqrt{\\frac{214.39}{600\\times1}}=\\sqrt{0.357}=0.598$ — very strong association.", working: "$V=0.598$", markCode: "M", part: "d" },
+      { reasoning: "Sparse groups inflate standard errors and can violate the expected-frequency rule; under-represented groups weaken the estimate of their true rates.", working: "representation", markCode: "M", part: "e" },
+    ],
+    finalAnswer: "$\\chi^2=214.39$, df 2, $V=0.598$ — reject; very strong association between employment and insurance",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s5-q8",
+    difficulty: "hard",
+    stem: "Age vs subscription tier on two platforms:\n\n**A**: <25: 50/30, 25+: 30/70 (basic/premium, n = 180). **B**: <25: 60/40, 25+: 45/55 (n = 200).\n\n(a) Test A at 5%. (b) Test B at 5%. (c) Cramér's V each. (d) Compare strengths. (e) Why further investigation?",
+    parts: [
+      { label: "a", prompt: "Test A", marks: 1 },
+      { label: "b", prompt: "Test B", marks: 1 },
+      { label: "c", prompt: "Cramér's V", marks: 1 },
+      { label: "d", prompt: "Compare", marks: 1 },
+      { label: "e", prompt: "Further test", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "A: $\\chi^2=19.01$, df 1, p $\\approx0.000013$ — reject strongly.", working: "reject", markCode: "M", part: "a" },
+      { reasoning: "B: $\\chi^2=4.51$, df 1, p $\\approx0.034$ — reject at 5%, borderline.", working: "reject", markCode: "M", part: "b" },
+      { reasoning: "$V_A=\\sqrt{19.01/180}\\approx0.325$; $V_B=\\sqrt{4.51/200}\\approx0.150$.", working: "0.325, 0.150", markCode: "M", part: "c" },
+      { reasoning: "Platform A's age-tier association is roughly twice as strong as B's.", working: "A stronger", markCode: "M", part: "d" },
+      { reasoning: "Samples differ in size and composition; confirming the platforms genuinely differ needs a test of homogeneity/interaction, not just separate tests.", working: "homogeneity", markCode: "M", part: "e" },
+    ],
+    finalAnswer: "A: $\\chi^2=19.01$, $V=0.325$; B: $\\chi^2=4.51$, $V=0.150$ — both reject, A much stronger",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s5-q9",
+    difficulty: "hard",
+    stem: "Three chi-squared tests: A ($\\chi^2=12.4$, df 2, n = 100, 2×3), B (18.7, 6, 500, 3×4), C (25.2, 4, 1000, 3×5).\n\n(a) p-values. (b) Significant at 5%? (c) Cramér's V each. (d) Rank by strength. (e) Why doesn't largest $\\chi^2$ mean strongest?",
+    parts: [
+      { label: "a", prompt: "p-values", marks: 1 },
+      { label: "b", prompt: "Significant?", marks: 1 },
+      { label: "c", prompt: "Cramér's V", marks: 1 },
+      { label: "d", prompt: "Rank", marks: 1 },
+      { label: "e", prompt: "Why not", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "p: A $\\approx0.002$, B $\\approx0.0047$, C $\\approx0.00003$ — all significant at 5%.", working: "all sig", markCode: "M", part: "a" },
+      { reasoning: "All three reject $H_0$.", working: "yes ×3", markCode: "M", part: "b" },
+      { reasoning: "$V_A=\\sqrt{12.4/100}=0.352$; $V_B=\\sqrt{18.7/1000}=0.137$; $V_C=\\sqrt{25.2/2000}=0.112$.", working: "0.352, 0.137, 0.112", markCode: "M", part: "c" },
+      { reasoning: "Strength ranking: A > B > C.", working: "A, B, C", markCode: "M", part: "d" },
+      { reasoning: "$\\chi^2$ grows with n and df; Cramér's V normalises for table size and sample size, so it measures association strength.", working: "normalisation", markCode: "M", part: "e" },
+    ],
+    finalAnswer: "All significant; $V$: A 0.352 > B 0.137 > C 0.112 — largest $\\chi^2$ (C) is weakest association",
+  }),
+  ansQ({
+    id: "bank-u11-ind-s5-q10",
+    difficulty: "hard",
+    stem: "Access vs performance by region (n = 800 pooled):\n\n| Region | High-pass | High-fail | Low-pass | Low-fail |\n|---|---:|---:|---:|---:|\n| A | 90 | 10 | 60 | 40 |\n| B | 80 | 20 | 55 | 45 |\n| C | 70 | 30 | 50 | 50 |\n| D | 85 | 15 | 65 | 35 |\n\n(a) Pooled table. (b) Expected. (c) Test at 1%. (d) Cramér's V. (e) Separate regional tests. (f) Compare. (g) Confounding/aggregation.",
+    parts: [
+      { label: "a", prompt: "Pooled", marks: 1 },
+      { label: "b", prompt: "Expected", marks: 1 },
+      { label: "c", prompt: "Decision", marks: 1 },
+      { label: "d", prompt: "Cramér's V", marks: 1 },
+      { label: "e", prompt: "Regional tests", marks: 1 },
+      { label: "f", prompt: "Compare", marks: 1 },
+      { label: "g", prompt: "Confounding", marks: 1 },
+    ],
+    lines: [
+      { reasoning: "Pooled: high access pass 325, fail 75; low access pass 230, fail 170.", working: "2×2", markCode: "M", part: "a" },
+      { reasoning: "$E=277.5,122.5$ per row.", working: "277.5, 122.5", markCode: "M", part: "b" },
+      { reasoning: "$\\chi^2=8.13+18.42\\times2=53.10$; df 1 — reject decisively at 1%.", working: "reject", markCode: "M", part: "c" },
+      { reasoning: "$V=\\sqrt{53.10/800}\\approx0.258$ — moderate association.", working: "$V\\approx0.258$", markCode: "M", part: "d" },
+      { reasoning: "Regional: A $\\chi^2=24$ ($V=0.35$), B 14.2 ($V=0.27$), C 8.3 ($V=0.20$), D 10.7 ($V=0.23$) — all reject.", working: "all reject", markCode: "M", part: "e" },
+      { reasoning: "Every region shows the access-performance link; strength varies (A strongest) but direction is consistent.", working: "consistent", markCode: "M", part: "f" },
+      { reasoning: "Region may confound both access and performance; pooled analysis can mask heterogeneity — regional V values and confounders must be considered.", working: "confounding", markCode: "M", part: "g" },
+    ],
+    finalAnswer: "Pooled $\\chi^2=53.10$, $V=0.258$ — reject; all regions reject individually; association consistent but strength varies",
+  }),
+];
+
+export const lesson114: Lesson = {
+  id: "bank-u11-chi2-independence",
+  code: "11-4",
+  title: "Chi-squared Tests of Independence and Association",
+  goal: "I CAN compute expected frequencies and chi-squared statistics for contingency tables, determine df, test independence or association, measure strength with Cramér's V, and interpret limitations including confounding and aggregation.",
+  standards: ["AI.AHL.4.10", "AA.AHL.4.10"],
+  vocabulary: [
+    {
+      term: "Expected frequency (table)",
+      definition: "$E_{ij}=\\frac{\\text{row total}\\times\\text{column total}}{N}$.",
+    },
+    {
+      term: "Degrees of freedom",
+      definition: "$df=(r-1)(c-1)$ for an $r\\times c$ contingency table.",
+    },
+    {
+      term: "Cramér's V",
+      definition: "$V=\\sqrt{\\frac{\\chi^2}{N\\min(r-1,c-1)}}$ — normalised measure of association strength.",
+    },
+  ],
+  concepts: [
+    {
+      id: "bank-u11-ind-basics",
+      title: "Table basics: expected frequencies and decisions",
+      skill:
+        "Compute expected frequencies, chi-squared statistics, df and test decisions for independence; distinguish GOF from independence tests.",
+      lesson: {
+        sections: [
+          {
+            heading: "Expected frequencies",
+            body: "Under independence each cell's expectation is the product of its row and column proportions times N: $E_{ij}=R_iC_j/N$.",
+          },
+          {
+            heading: "Decision",
+            body: "Reject independence when $\\chi^2$ exceeds the critical value or p < $\\alpha$; large tables need all $E_{ij}\\ge5$ roughly.",
+          },
+        ],
+        keyFormulas: [
+          {
+            name: "Chi-squared independence",
+            statement: "$\\chi^2=\\sum\\frac{(O-E)^2}{E}\\sim\\chi^2_{(r-1)(c-1)}$.",
+          },
+        ],
+        workedExample: {
+          problem: "Gender × participation: $\\chi^2=5.65$, df 1.",
+          solution: "$5.65>3.84$ — reject; participation associated with gender.",
+        },
+      },
+      questions: [...t24a, ...t24b.slice(0, 5)],
+    },
+    {
+      id: "bank-u11-ind-strength",
+      title: "Strength of association: Cramér's V and interpretation",
+      skill:
+        "Measure association strength with Cramér's V, identify cells driving the statistic, and interpret results with practical meaning and confounding awareness.",
+      lesson: {
+        sections: [
+          {
+            heading: "Cramér's V",
+            body: "$V=\\sqrt{\\chi^2/(N\\min(r-1,c-1))}$ ranges 0–1; ~0.1 weak, ~0.3 moderate, ~0.5 strong for typical tables.",
+          },
+          {
+            heading: "Interpretation",
+            body: "Significance detects any departure; V quantifies strength; cell contributions reveal direction; association is not causation.",
+          },
+        ],
+        keyFormulas: [
+          {
+            name: "Cramér's V",
+            statement: "$V=\\sqrt{\\frac{\\chi^2}{N\\min(r-1,c-1)}}$.",
+          },
+        ],
+        workedExample: {
+          problem: "$\\chi^2=39.71$, N = 750, 3×3 table.",
+          solution: "$V=\\sqrt{39.71/1500}\\approx0.163$ — weak-to-moderate association.",
+        },
+      },
+      questions: [...t24b.slice(5), ...t24c],
+    },
+    {
+      id: "bank-u11-ind-advanced",
+      title: "Advanced tables: odds ratios, pooling and multi-population tests",
+      skill:
+        "Compute odds ratios, pool and split contingency tables across schools/regions/platforms, and discuss Simpson's paradox, confounding and aggregation effects.",
+      lesson: {
+        sections: [
+          {
+            heading: "Odds ratio",
+            body: "For 2×2 tables, $OR=\\frac{O_{11}O_{22}}{O_{12}O_{21}}$ measures relative odds — values far from 1 signal strong association.",
+          },
+          {
+            heading: "Aggregation",
+            body: "Pooling groups can mask or reverse associations (Simpson's paradox); compare regional/subgroup tests with the pooled result.",
+          },
+        ],
+        keyFormulas: [
+          {
+            name: "Odds ratio",
+            statement: "$OR=\\frac{a\\,d}{b\\,c}$ for table [[a,b],[c,d]].",
+          },
+        ],
+        workedExample: {
+          problem: "Pooled intervention test: $\\chi^2=6.93$, df 1; schools differ.",
+          solution: "Reject pooled independence, but check school-level tests for heterogeneity before concluding.",
+        },
+      },
+      questions: [...t24d],
+    },
+  ],
+};
